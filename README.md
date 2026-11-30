@@ -1,5 +1,7 @@
 # 猫哥亡命天涯 · Cat on the Run
 
+[在线游玩《猫哥亡命天涯》](https://supertapir.github.io/Cat-on-the-Run/)
+
 ![猫哥亡命天涯封面，灰猫在森林跑道上奔跑](docs/images/game/cover.png)
 
 Babylon.js 第三人称 3D 无尽跑酷原型。默认用键盘控制液体伸长，脚留在地面、身体伸高，松手保持；在「操作与设置」可关闭伸长，切回整体升降，选择会保存在本机；鱼干让角色变胖，跑道逐步加速至 72 米/秒。角色、场景、道路、界面和声音使用 Kenney、KayKit、Quaternius 等社区素材；环境光来自 Poly Haven，Greek Temple 使用 CC BY 3.0 授权，其余许可和来源见 [素材清单](public/assets/README.md)。主菜单及 HUD 在 Babylon GUI 内渲染，招募/商店/备战使用可访问的 HTML 弹窗。
