@@ -1,0 +1,45 @@
+{
+  "retrieved": "2026-10-31",
+  "authorization": "User confirmed authorization in this conversation: 陶喆的歌我们有授权你下载就行了",
+  "tracks": [
+    {
+      "file": "regular-friends.webm",
+      "title": "陶喆 David Tao – 普通朋友 Regular Friends (官方完整版MV)",
+      "uploader": "Timeless Music",
+      "source": "https://www.youtube.com/watch?v=3L3Me4JXVqE",
+      "duration": 252.441,
+      "bytes": 4438862,
+      "sha256": "65b4b12339156a40f4cc922579e977921c17a9dc598a00eb8da3eb922f2996f5",
+      "decoded_pcm_sha256": "bd243b4b83ab45ae590a0415aff38fb08277e5e23b674fd7215708544fe7a6a1",
+      "source_lufs": -11.2,
+      "playback_gain": 0.363078,
+      "processing": "Original downloaded WebM/Opus file copied unchanged; no re-encoding, trimming, pitch or tempo changes"
+    },
+    {
+      "file": "moon-over-my-heart.webm",
+      "title": "陶喆 David Tao - 月亮代表誰的心 Moon Over My Heart (Official 官方完整版MV)",
+      "uploader": "Timeless Music",
+      "source": "https://www.youtube.com/watch?v=-iyyvnzxUnE",
+      "duration": 202.021,
+      "bytes": 3350212,
+      "sha256": "163d57278335ce9503898709f68f8d38f6e6ffb4adda0ae1e8f92e7283534d31",
+      "decoded_pcm_sha256": "7bcfcf2546154273be12c15b76bcfb099c6973fcaacf0f911f1cc593327fd9c1",
+      "source_lufs": -18.3,
+      "playback_gain": 0.822243,
+      "processing": "Original downloaded WebM/Opus file copied unchanged; no re-encoding, trimming, pitch or tempo changes"
+    },
+    {
+      "file": "quicksand-reimagined.webm",
+      "title": "陶喆 David Tao - 流沙 (Reimagined) Official Music Video",
+      "uploader": "陶喆 David Tao",
+      "source": "https://www.youtube.com/watch?v=2xAmQ4y44eo",
+      "duration": 296.241,
+      "bytes": 4984563,
+      "sha256": "ca7d6a5da15a530692ec44e54f168a2af3ace8fb45d90b4d73b8c843398b6006",
+      "decoded_pcm_sha256": "55d624e877c2661f29145dcf76d848e29a5b51eb8c2d67c9bb99db73adc6c528",
+      "source_lufs": -11.2,
+      "playback_gain": 0.363078,
+      "processing": "Original downloaded WebM/Opus file copied unchanged; no re-encoding, trimming, pitch or tempo changes"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Kenney — Digital Audio (ready.ogg)
+
+Created and distributed by Kenney (https://kenney.nl).
+
+License: Creative Commons Zero (CC0 1.0 Universal)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Official pack license declarations:
+https://kenney.nl/assets/digital-audio
+
+See SOURCES.md for original filenames and download provenance.
+
+voices/*.ogg are NOT Kenney/CC0: they are character voice lines from Tencent's
+Naruto Mobile official ninja database, rights reserved by the original holders.
+See voices/SOURCES.md.

@@ -1,0 +1,6 @@
+License record (not an author-supplied archive file)
+Author: Quaternius
+License displayed by each source model page: Public Domain (CC0)
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+Sources and original download URLs are recorded in README.md alongside the unchanged GLBs.
+Verified on 2026-10-30.

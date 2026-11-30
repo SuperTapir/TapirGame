@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="30" viewBox="0 0 210 30">
+  <defs>
+    <linearGradient id="rim" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffedce"/><stop offset=".48" stop-color="#efbd90"/><stop offset="1" stop-color="#a97963"/>
+    </linearGradient>
+    <linearGradient id="glaze" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".37"/><stop offset=".38" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset=".39" stop-color="#fff" stop-opacity="0"/><stop offset=".76" stop-color="#721d37" stop-opacity="0"/><stop offset="1" stop-color="#721d37" stop-opacity=".4"/>
+    </linearGradient>
+  </defs>
+  <!-- The cutout exposes the live damage, recovery and life layers underneath. -->
+  <path fill="#292333" fill-rule="evenodd" d="M12 1h189l8 8v12l-8 8H12L1 18v-6z M30 8h173l-3 13H27z"/>
+  <path fill="url(#rim)" fill-rule="evenodd" d="M12 3h188l7 7v9l-7 7H12L3 17v-5z M28.5 6h177l-4 17h-177z"/>
+  <path fill="url(#glaze)" d="M30 8h173l-3 13H27z"/>
+  <path d="M73.25 8l-3 13M116.5 8l-3 13M159.75 8l-3 13" stroke="#402332" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M32 4h151" stroke="#fff5dd" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,54 @@
+# Merge Train 开关优先读取项目「设置 → CI/CD → 变量」中的 COMPANY_MERGE_TRAIN。
+# 未配置项目变量时，读取默认分支此文件（或自定义 CI 路径）的顶层 variables。
+# 默认打开；此回退值改成 "false" 并合入默认分支后关闭队列。Controller 不解析 include。
+variables:
+  COMPANY_MERGE_TRAIN: "true"
+  # 目标分支命中此列表时仍运行 Merge Train CI，通过后由人在 MR 页面合并。
+  # 项目 CI/CD 同名变量优先；未设置时 Controller 读取默认分支的此值。
+  # 使用 JSON 字符串列出精确分支名，例如 '["master","dev"]'；[] 表示全部自动合并。
+  COMPANY_MERGE_TRAIN_NO_AUTO_MERGE_TARGET_BRANCHES: '[]'
+  # 项目 CI/CD 变量 COMPANY_MR_DELETE_SOURCE_BRANCH 优先；未配置时读取 MR 源提交的此值。
+  # 项目变量 "true" 会作用于所有符合条件的 MR；文件中的 "true" 会随合并被后续分支继承。
+  COMPANY_MR_DELETE_SOURCE_BRANCH: "false"
+
+# 默认示例 Job 已不再启用。需要时取消下面注释。
+# 只接受列车调度的 API Pipeline：
+#workflow:
+#  rules:
+#    - if: '$COMPANY_MT == "true" && $CI_PIPELINE_SOURCE == "api"'
+#    - when: never
+#
+# 列车 Pipeline + 默认分支 push：
+#workflow:
+#  rules:
+#    - if: '$COMPANY_MT == "true" && $CI_PIPELINE_SOURCE == "api"'
+#    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+#    - when: never
+#
+#stages:
+#  - verify
+#
+#linux_quality:
+#  stage: verify
+#  tags:
+#    - linux-ci
+#  script:
+#    - echo 1
+#
+#windows_quality:
+#  stage: verify
+#  tags:
+#    - windows-ci
+#    - arch-amd64
+#  script:
+#    - echo 1
+#
+#macos_quality:
+#  stage: verify
+#  tags:
+#    - macos-ci
+#    - arch-arm64
+#    - electron
+#    - gui
+#  script:
+#    - echo 1

@@ -1,0 +1,305 @@
+[
+  {
+    "use": "fish",
+    "file": "fish-coin.wav",
+    "url": "https://www.youtube.com/watch?v=wIamg9wSdMg",
+    "title": "[Super Mario Bros] Coin Sound Effect [Free Ringtone Download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "93be65fa0fab61e32f4398adc0e9c36934eec2c440f8c2e3bbb21d3603a0f110",
+    "sha256": "e88d70eaab597ccaa36b16a8a8713d493cf0dd0081d69058627f06ece23e6c81",
+    "bytes": 169038,
+    "duration": 0.88,
+    "trim_seconds": {
+      "start": 0.49,
+      "end": 1.37
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "combo",
+    "file": "combo-1up.wav",
+    "url": "https://www.youtube.com/watch?v=DhfRacFexpU",
+    "title": "[Super Mario Bros] 1UP Mushroom Sound Effect [Free Ringtone Download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "11afd23cde1d0963f0fb6a78587f3161e7114a8944407d7757f2d230ecd6ea23",
+    "sha256": "27cde9765000d6792d1e374a4a255e8373766dd3f5c13f9b29cb4a1a2f685620",
+    "bytes": 169038,
+    "duration": 0.88,
+    "trim_seconds": {
+      "start": 0.09,
+      "end": 0.97
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0.",
+    "additional_uses": [
+      "shield-pickup"
+    ]
+  },
+  {
+    "use": "character-unlock",
+    "file": "character-unlock.webm",
+    "url": "https://www.youtube.com/watch?v=gO1XOQmV1SY",
+    "title": "Super Smash Bros Ultimate Unlocked Sound Effect",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "2c21fefca2d4e47dd8e374e1e19a8539f5612d3f17d8622fa624130dfb94877a",
+    "sha256": "2c21fefca2d4e47dd8e374e1e19a8539f5612d3f17d8622fa624130dfb94877a",
+    "bytes": 39279,
+    "duration": 4.081,
+    "trim_seconds": null,
+    "processing": "Unchanged downloaded WebM/Opus",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "invincibility",
+    "file": "invincibility.webm",
+    "url": "https://www.youtube.com/watch?v=TlpTVRNHRRo",
+    "title": "[Super Mario Bros] Invincibility Theme Sound Effect [Free Ringtone Download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "reserved",
+    "source_sha256": "09b97c27673c792d88978ca0634c40e75ce9986704f4c8b4955057f80f4de8d6",
+    "sha256": "09b97c27673c792d88978ca0634c40e75ce9986704f4c8b4955057f80f4de8d6",
+    "bytes": 228147,
+    "duration": 12.041,
+    "trim_seconds": null,
+    "processing": "Unchanged downloaded WebM/Opus",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "restart",
+    "file": "retry-bonfire.wav",
+    "url": "https://www.youtube.com/watch?v=wLAA0BZpbIE",
+    "title": "[Dark Souls] Bonfire Sound Effect [Free Ringtone Download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "0e06eeaee4bd3803bd67c84bb85c4e7e679f61cb7443b07904306e04829bf7e3",
+    "sha256": "48bd14f8131e195d3acd141a396e1766b7c649b1293741485dd8eb64227c1b9e",
+    "bytes": 958158,
+    "duration": 4.99,
+    "trim_seconds": {
+      "start": 0.21,
+      "end": 5.2
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "settings",
+    "file": "settings-confirm.wav",
+    "url": "https://www.youtube.com/watch?v=iG380KpJ8Iw",
+    "title": "Sheikah Slate Confirmed Sound Effect - Zelda Breath Of The Wild [Free ringtone download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "6f80165cf1383a651eef414eca0be6ad7bcb880fe85e7ee767943c3334b96ab7",
+    "sha256": "f38539d9e9f3346b0f2cff1235c295b6e4cbe7fb0d7d22deb07baaa962fe72da",
+    "bytes": 174798,
+    "duration": 0.91,
+    "trim_seconds": {
+      "start": 0.24,
+      "end": 1.15
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "burn",
+    "file": "burn-fire.wav",
+    "url": "https://www.youtube.com/watch?v=SB4limUh_kw",
+    "title": "[Super Mario Bros] Bowser Fire Sound Effect [Free Ringtone Download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "320a5416011ca8671f5ab4e03c448e18664f89be362cb69d1a74b3fb1fa877ee",
+    "sha256": "6ea695e5c9238a419ecefed93fd628123c1a738ba44e28f2b91462d47c4acfa3",
+    "bytes": 217038,
+    "duration": 1.13,
+    "trim_seconds": {
+      "start": 0.33,
+      "end": 1.46
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "hell-entry",
+    "file": "hell-entry-laugh.wav",
+    "url": "https://www.youtube.com/watch?v=MUMrzSxRgXg",
+    "title": "Super Mario 64 Bowser Laugh Sound Effect [Free Ringtone Download]",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "d666836fe9a3a2f3fcfad1c3ac1f552f02b94318e6010963bb07f059492454ef",
+    "sha256": "8e97b359fc3793289c3c0b0f54741997bbf1d900d1e9437cdc6c899ffc313774",
+    "bytes": 514638,
+    "duration": 2.68,
+    "trim_seconds": {
+      "start": 0.53,
+      "end": 3.21
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "hit",
+    "file": "obstacle-hit.wav",
+    "url": "https://www.youtube.com/watch?v=-vH2b55TSHI",
+    "title": "Fahhhh - Sound effect (HD)",
+    "uploader": "HighQualitySFX",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "cbe57d9f690145201714f81174a5ad31a1de30931c89a65da70b459602fae61a",
+    "sha256": "37c8291c4dd87860bda1b1491840466f81db68e31efe78019035cff49f0e78c0",
+    "bytes": 447438,
+    "duration": 2.33,
+    "trim_seconds": {
+      "start": 0.69,
+      "end": 3.02
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "lap-complete",
+    "file": "lap-complete.wav",
+    "url": "https://www.youtube.com/watch?v=XK-pXjhgO48",
+    "title": "Mario Kart 64 Finish Line Sound Effect",
+    "uploader": "Youtube Sound Effects",
+    "retrieved": "2026-10-31",
+    "status": "active",
+    "source_sha256": "68839856e9f1a232c794ab078e083488c54b4789ccc8423516e36aa1279b2517",
+    "sha256": "fe118b7cb41058937832427c908cb81dee5721f59c86a3ec3a2a6648cbd5fe52",
+    "bytes": 374478,
+    "duration": 1.95,
+    "trim_seconds": {
+      "start": 0.96,
+      "end": 2.91
+    },
+    "processing": "Decode to 16-bit PCM WAV; remove boundary silence only; no pitch, speed or gain change in file",
+    "license": "Source-game audio; source video does not provide an explicit reuse license. User-selected; not Kenney/CC0."
+  },
+  {
+    "use": "chestNearby",
+    "file": "chest-shimmer.wav",
+    "url": "https://www.youtube.com/watch?v=0Gdm8hktXRQ",
+    "title": "Shining SFX",
+    "uploader": "FX VAULT",
+    "retrieved": "2026-11-04",
+    "status": "active",
+    "source_sha256": "fecc6adc087b9fafdeff0c78fc8585fdccf33b78e0085f723a6b6d819a6f25ae",
+    "sha256": "401563b2a7474dffe9c6e8cc51c95593619db3c20dcbc46968e7371ecda1ba2b",
+    "bytes": 654798,
+    "duration": 3.41,
+    "trim_seconds": {
+      "start": 0.19,
+      "end": 3.6
+    },
+    "processing": "Trim boundary silence; 16-bit PCM WAV; gain 12 dB; 10 ms fade in and 80 ms fade out; original pitch/speed.",
+    "license": "User-selected source audio; no explicit reuse license provided by source video. Not Kenney/CC0."
+  },
+  {
+    "use": "chestOpen",
+    "file": "chest-open.wav",
+    "url": "https://www.youtube.com/watch?v=MmhwhVnIV2U",
+    "title": "Treasure Chest Sound Effect",
+    "uploader": "Free Audio Zone",
+    "retrieved": "2026-11-04",
+    "status": "active",
+    "source_sha256": "5fbc53c74a0aae4da8d308770a3eb7f7810ca9effc7683226bc1d4edcfe6f570",
+    "sha256": "ff14d1876dc6aa6c2087250e773e0394e589abe96d451852f390f44f052af229",
+    "bytes": 522126,
+    "duration": 2.7199999999999998,
+    "trim_seconds": {
+      "start": 0.08,
+      "end": 2.8
+    },
+    "processing": "Trim boundary silence; 16-bit PCM WAV; gain 0 dB; 10 ms fade in and 80 ms fade out; original pitch/speed.",
+    "license": "User-selected source audio; no explicit reuse license provided by source video. Not Kenney/CC0."
+  },
+  {
+    "use": "shop-bgm",
+    "file": "shop-music.ogg",
+    "url": "https://www.youtube.com/watch?v=X0wBWr_KuVE",
+    "title": "Slay the Spire: Meet The Merchant Extended",
+    "uploader": "The Dumping Ground",
+    "retrieved": "2026-11-04",
+    "status": "active",
+    "source_sha256": "9390881237399c81eb1566450a41e4cbeb076a7e37f0bb48c776ba35a25f1dc4",
+    "sha256": "57945b5267d6420227dcc9b6a3c26dcb6b4aada7bd84e582ef3395b8a99aca98",
+    "bytes": 1332152,
+    "duration": 110.53097916666667,
+    "trim_seconds": {
+      "start": 0,
+      "end": 110.53097916666667
+    },
+    "processing": "Extract one repeated musical cycle, measured by waveform correlation; encode Ogg Opus at 96 kbps; no pitch, speed or gain change",
+    "license": "User-selected source video; no explicit reuse license in metadata. Not Kenney/CC0."
+  },
+  {
+    "use": "shop-purchase",
+    "file": "shop-buy.wav",
+    "url": "https://www.youtube.com/watch?v=trR5YxZjfes",
+    "title": "Cash Register Cha-Ching | Sound Effect | (Kaching) - Sound - HD",
+    "uploader": "cashregistersound",
+    "retrieved": "2026-11-04",
+    "status": "active",
+    "source_sha256": "b5c55112945941c9a84d674a00193c86cd6f0a9965c74efcbea5229d9e82679b",
+    "sha256": "66d6296cbbc96170d3400a8fb174c9894e5ec629c839957f5fdf4cbae66c6fb5",
+    "bytes": 286158,
+    "duration": 1.49,
+    "trim_seconds": {
+      "start": 2.11,
+      "end": 3.6
+    },
+    "processing": "Remove boundary silence; decode 48 kHz stereo 16-bit PCM; no pitch, speed or gain change",
+    "license": "User-selected source video; no explicit reuse license in metadata. Not Kenney/CC0."
+  },
+  {
+    "use": "loadout-bgm",
+    "file": "loadout-music.ogg",
+    "url": "https://www.youtube.com/watch?v=YrsCvIJ4Abw",
+    "title": "Brotato Original Soundtrack - Liquid Glass",
+    "uploader": "Blobfish Games",
+    "composer": "Adonai",
+    "retrieved": "2026-11-04",
+    "status": "active",
+    "source_sha256": "7445818d9e4d1c9cd7cc5af7ae9809b036f5e790a29679dea68e62929579b4d0",
+    "sha256": "4215c5caad75bdeccd79435f62079dd747f9a6fc74e6aad1816c8e9fcd191b58",
+    "bytes": 2193789,
+    "duration": 162.65,
+    "trim_seconds": {
+      "start": 0,
+      "end": 162.65
+    },
+    "processing": "Keep full musical content and natural fade; remove trailing silence; encode 48 kHz stereo Ogg Opus at 96 kbps; no pitch, speed or gain change",
+    "license": "User-selected source video; no explicit reuse license in metadata. Not Kenney/CC0."
+  },
+  {
+    "use": "snow-bgm",
+    "file": "island-snow.ogg",
+    "url": "https://www.youtube.com/watch?v=cK002dkICpA",
+    "title": "动森合集 · 河流版（雪山选段）",
+    "uploader": "BGM channel",
+    "selected": "2026-11-09",
+    "status": "active",
+    "local_source": "island-collection/28.m4a",
+    "source_sha256": "7c8fa6ce1d6d113e0424db276e1e5cea6f0854763245b42829d1c270ffdab3f0",
+    "sha256": "5891fb496bc66644836f7faab8b6e7f27511728036ad7c9b9dc1703282ec8c7e",
+    "bytes": 1204422,
+    "duration": 88,
+    "source_range_seconds": {
+      "start": 3372,
+      "end": 3462
+    },
+    "processing": "Crop local 56:00 slice at 12–102 seconds; wrap with a 2-second linear tail/head crossfade (playback begins at 56:14); constant gain +1.8 dB; 48 kHz stereo Ogg Opus at 96 kbps; original pitch and tempo.",
+    "license": "Existing user-selected source; source video does not provide an explicit reuse license. Not Kenney/CC0."
+  }
+]

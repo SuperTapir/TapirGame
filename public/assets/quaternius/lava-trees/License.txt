@@ -1,0 +1,5 @@
+License record, not an author-supplied file.
+Author: Quaternius
+License displayed by both model pages: Public Domain (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+See README.md for exact model pages, original downloads and hashes. Verified 2026-10-30.

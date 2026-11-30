@@ -1,0 +1,10 @@
+Modular Temple Pack
+Author: Keith at Fertile Soil Productions
+
+The author lists the asset license as Creative Commons Zero v1.0 Universal (CC0).
+Source: https://fertile-soil-productions.itch.io/temple-modular-collection
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The original download contains OBJ and MTL files and no separate license file.
+This notice records the license published on the author's page, checked 2026-11-09.

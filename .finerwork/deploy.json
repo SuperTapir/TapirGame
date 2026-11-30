@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "gitlab": {
+    "host": "code.geelib.qihoo.net",
+    "port": 11022,
+    "pathWithNamespace": "wis-sites/tapirgame"
+  },
+  "app": {
+    "id": 1121,
+    "name": "tapirgame",
+    "title": "猫哥亡命天涯",
+    "deployType": "Stark",
+    "starkNamespaceId": 822,
+    "starkAppId": 7356
+  },
+  "deploy": {
+    "defaultEnv": "prod",
+    "dockerfile": "Dockerfile",
+    "context": ".",
+    "interval": 5,
+    "pushRetry": 3,
+    "environments": {
+      "prod": {
+        "pipelineId": 2706,
+        "address": "https://tapirgame.eai.qihoo.net"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="76" viewBox="0 0 64 76">
+  <path d="M10 3h44a7 7 0 0 1 7 7v47a7 7 0 0 1-7 7H33L20 73l2-9H10a7 7 0 0 1-7-7V10a7 7 0 0 1 7-7Z" fill="#fff9e8" stroke="#29443d" stroke-width="3"/>
+  <circle cx="32" cy="28" r="20" fill="#ffd36e" stroke="#ab742c" stroke-width="2"/>
+  <path d="m19 20 8 4m18-4-8 4" fill="none" stroke="#624431" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="32" cy="35" rx="8" ry="6" fill="#624431"/>
+  <path d="M29 37q3-4 7 0v5h-7Z" fill="#ef8c84"/>
+  <path d="M42 33q-6 8-1 9t1-9" fill="#7ed6ef"/>
+  <text x="32" y="59" text-anchor="middle" font-size="11" font-weight="bold" font-family="sans-serif" fill="#624431">饿了</text>
+</svg>
